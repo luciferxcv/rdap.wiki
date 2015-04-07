@@ -3,7 +3,7 @@ It is used to configure RdapQueryClient or RdapUpdateClient.
 ## Constructor  
 * RdapClientConfig(String url)
 
-  **url** > _Url of target server._
+  **url :**  _Url of target server._
 
 ## Methods
 * setConnectTimeout(int connectTimeout)
