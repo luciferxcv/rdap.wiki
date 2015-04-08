@@ -16,8 +16,9 @@ setKeyStorePassword(String keyStorePassword) | Password of keystore file.
 setUrl(String url) | If you want to change the url of target server, you can use this method to designate new url.
 
 ## Sample
+
+* HTTP:
 ```
-  HTTP:
   RdapClientConfig config = new RdapClientConfig("http://www.sample.com");
   RdapQueryClient client = new RdapQueryClient(config);
     or
@@ -25,8 +26,9 @@ setUrl(String url) | If you want to change the url of target server, you can use
   config.setConnectTimeout(3000);
   config.setReadTimeout(6000);
   RdapQueryClient client = new RdapQueryClient(config);
-
-  HTTPS:
+```
+* HTTPS:
+```
   RdapClientConfig config = new RdapClientConfig("https://www.sample.com");
   config.setConnectTimeout(5000);
   config.setKeyStoreFilePath("D:/sample.keystore");
