@@ -15,7 +15,7 @@ setKeyStoreFilePath(String keyStoreFilePath) | In the case of https, the keystor
 setKeyStorePassword(String keyStorePassword) | Password of keystore file.
 setUrl(String url) | If you want to change the url of target server, you can use this method to designate new url.
 
-## Sample
+## Samples
 
 * HTTP:
 ```
