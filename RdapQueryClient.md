@@ -14,14 +14,14 @@ queryDomain(String name) | Query domain by name.
 queryNameserver(String name) | Query nameserver by name.
 queryAutnum(long autnum) | Query autnum by Autonomous System Number.
 queryEntity(String handle) | Query entity by handle.
-searchDomainByName(String name) | 
-searchDomainByNsLdhName(String nsLdhName) | 
-searchDomainByNsIp(String nsIp) | 
-searchNameserverByName(String param) | 
-searchNameserverByIp(String ip) | 
-searchEntityByFn(String name) | 
-searchEntityByHandle(String handle) | 
-help() | 
+searchDomainByName(String name) | Search domain by name.
+searchDomainByNsLdhName(String nsLdhName) | Search domain by nsLdhName.
+searchDomainByNsIp(String nsIp) | Search domain by nsLIp.
+searchNameserverByName(String name) | Search nameserver by name.
+searchNameserverByIp(String ip) | Search nameserver by ip.
+searchEntityByFn(String name) | Search entity by name.
+searchEntityByHandle(String handle) | Search entity by handle.
+help() | Query for help.
 
 ## Samples
 * Query
