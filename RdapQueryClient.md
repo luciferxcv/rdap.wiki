@@ -25,5 +25,20 @@ help() |
 
 ## Sample
 * Query
+```
+  RdapClientConfig config = new RdapClientConfig("http://www.sample.com");
+  RdapQueryClient client = new RdapQueryClient(config);
+  IpDto ip = client.queryIp("222.80.18.18", 25);
+```
 * Search
+```
+  RdapClientConfig config = new RdapClientConfig("http://www.sample.com");
+  RdapQueryClient client = new RdapQueryClient(config);
+  DomainDto domain = client.searchDomainByNsLdhName("ns1.host*.cn");
+```
 * Help
+```
+  RdapClientConfig config = new RdapClientConfig("http://www.sample.com");
+  RdapQueryClient client = new RdapQueryClient(config);
+  Help help = client.help();
+```
