@@ -1,27 +1,29 @@
 ## Summary
-Query ip, domain, nameserver, entity, autnum or help from server.Also can search these objects by parameter.
+Query ip, domain, nameserver, entity, autnum or help from server.You can also search these objects by parameter.
 ## Constructor
+Declaration | Description
+--- | ---
+RdapQueryClient(RdapClientConfig config) | 
 
 ## Methods
-* queryIp(String address) 
+Declaration | Description
+--- | ---
+queryIp(String address) | Query IP by ip address like "74.125.203.113".
+queryIp(String address, int cidrLength) | Query IP by ip address using CIDR architecture like "222.80.18.18/25".
+queryDomain(String name) | Query domain by name.
+queryNameserver(String name) | Query nameserver by name.
+queryAutnum(long autnum) | Query autnum by Autonomous System Number.
+queryEntity(String handle) | Query entity by handle.
+searchDomainByName(String name) | 
+searchDomainByNsLdhName(String nsLdhName) | 
+searchDomainByNsIp(String nsIp) | 
+searchNameserverByName(String param) | 
+searchNameserverByIp(String ip) | 
+searchEntityByFn(String name) | 
+searchEntityByHandle(String handle) | 
+help() | 
 
-  **address :** _Ip address._
-* queryIp(String address, int cidrLength)
-
-  **address :** _Ip address._
-  
-  **cidrLength :** _The Integer representing binary number defining the network Bit-Mapped IP address_
-* queryDomain(String name)
-
-  **name :** _Domain name._
-* queryNameserver(String name)
-
-  **name :** _Nameserver name_
-* queryAutnum(long autnum)
-
-  **autnum :** _Autonomous System Number_
-* queryEntity(String handle)
-
-Method|Parameter|Sample
---- | --- | ---
-RdapQueryClient|config:RdapClientConfig |new RdapQueryClient(config)
+## Sample
+* Query
+* Search
+* Help
