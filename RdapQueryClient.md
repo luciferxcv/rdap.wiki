@@ -23,7 +23,7 @@ searchEntityByFn(String name) |
 searchEntityByHandle(String handle) | 
 help() | 
 
-## Sample
+## Samples
 * Query
 ```
   RdapClientConfig config = new RdapClientConfig("http://www.sample.com");
