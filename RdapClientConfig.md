@@ -33,4 +33,5 @@ setUrl(String url) | If you want to change the url of target server, you can use
   config.setConnectTimeout(5000);
   config.setKeyStoreFilePath("D:/sample.keystore");
   config.setKeyStorePassword("123456");
+  RdapQueryClient client = new RdapQueryClient(config);
 ```
