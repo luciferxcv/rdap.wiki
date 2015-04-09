@@ -1,7 +1,9 @@
 ## Summary
 Query ip, domain, nameserver, entity, autnum or help from server.You can also search these objects by parameter.
 ## Constructor
-RdapQueryClient(RdapClientConfig config)
+Declaration | Description
+--- | ---
+RdapQueryClient(RdapClientConfig config) | Clich [here](https://github.com/luciferxcv/rdap/wiki/RdapClientConfig) to view about RdapClientConfig.
 
 ## Methods
 Declaration | Description
