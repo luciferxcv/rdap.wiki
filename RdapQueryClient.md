@@ -3,7 +3,7 @@ Query ip, domain, nameserver, entity, autnum or help from server.You can also se
 ## Constructor
 Declaration | Description
 --- | ---
-RdapQueryClient(RdapClientConfig config) | Clich [here](https://github.com/luciferxcv/rdap/wiki/RdapClientConfig) to view about RdapClientConfig.
+RdapQueryClient(RdapClientConfig config) | Clich [here](https://github.com/luciferxcv/rdap/wiki/RdapClientConfig) to view RdapClientConfig.
 
 ## Methods
 Declaration | Description
